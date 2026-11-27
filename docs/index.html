@@ -36,7 +36,7 @@
         "@type": "WebSite",
         "@id": "https://bhavik8025.github.io/BEBO-the-PET/#website",
         "name": "BEBO the PET",
-        "alternateName": "BEBO",
+        "alternateName": "BEBO the PET app",
         "url": "https://bhavik8025.github.io/BEBO-the-PET/",
         "description": "Free AI desktop assistant for Windows, powered by GPT-OSS 120B and Groq.",
         "publisher": { "@id": "https://bhavik8025.github.io/BEBO-the-PET/#person" },
@@ -70,6 +70,8 @@
         "@type": "SoftwareApplication",
         "@id": "https://bhavik8025.github.io/BEBO-the-PET/#software",
         "name": "BEBO the PET",
+        "alternateName": ["BEBO the PET app", "BEBO desktop assistant"],
+        "disambiguatingDescription": "BEBO the PET is the free, open-source Windows AI desktop assistant created by Bhavik Thakkar, distributed at github.com/bhavik8025/BEBO-the-PET. It is unrelated to other software or websites named simply 'Bebo', including the former social network and any similarly named desktop projects by other authors.",
         "operatingSystem": "Windows 10, Windows 11",
         "applicationCategory": "ProductivityApplication",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -333,9 +335,14 @@
     }
     h1 {
       font-size: clamp(32px, 5vw, 56px); font-weight: 800; line-height: 1.1;
-      margin-bottom: 20px;
+      margin-bottom: 10px;
       background: linear-gradient(135deg, var(--text) 0%, var(--lpur) 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    h1 .h1-line2 { font-size: 0.56em; display: inline-block; }
+    .hero-tagline {
+      font-size: clamp(17px, 2.1vw, 21px); font-weight: 600;
+      color: var(--lpur); margin-bottom: 18px; letter-spacing: 0.01em;
     }
     .hero-sub {
       font-size: clamp(16px, 2vw, 19px); color: var(--muted);
@@ -592,7 +599,8 @@
     <div class="hero-inner">
       <div class="hero-left">
         <div class="badge">&#x1F680; v2.1 — Grab Any Text · Streaming · Living Pet</div>
-        <h1>Your AI Desktop Companion.<br>Always On. Always Ready.</h1>
+        <h1>BEBO the PET<br><span class="h1-line2">Free AI Desktop Assistant for Windows</span></h1>
+        <p class="hero-tagline">Always on. Always ready. One click away.</p>
         <p class="hero-sub">
           <strong>BEBO the PET</strong> is a free AI desktop assistant for Windows —
           a tiny animated robot that lives on your screen, powered by

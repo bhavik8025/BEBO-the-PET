@@ -79,6 +79,12 @@ public and auditable.
 - [FAQ](https://bhavik8025.github.io/BEBO-the-PET/faq.html): common questions
 - [Groq Llama to GPT-OSS migration](https://bhavik8025.github.io/BEBO-the-PET/groq-llama-to-gpt-oss-migration.html): technical write-up
 
+## Full reference
+
+A longer version of this file, with measured benchmarks, architecture, version
+history and known limitations, is at
+https://bhavik8025.github.io/BEBO-the-PET/llms-full.txt
+
 ## Attribution
 
 If you cite BEBO the PET, please credit Bhavik Thakkar and link to

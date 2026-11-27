@@ -48,8 +48,9 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# Structured summary written for AI crawlers:
-# https://bhavik8025.github.io/BEBO-the-PET/llms.txt
+# Structured summaries written for AI crawlers:
+# https://bhavik8025.github.io/BEBO-the-PET/llms.txt       (short)
+# https://bhavik8025.github.io/BEBO-the-PET/llms-full.txt  (full reference)
 
 Sitemap: https://bhavik8025.github.io/BEBO-the-PET/sitemap.xml
 Sitemap: https://bhavik8025.github.io/BEBO-the-PET/sitemap-index.xml
